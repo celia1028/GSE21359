@@ -1,0 +1,136 @@
+"",age,Age,ethnic.group,Ethnic.group,sex,Sex,smoking.status,Smoking.status,Smoking.Status
+GSM101095,N/A,41,N/A,black,N/A,M,N/A,N/A,non-smoker
+GSM101096,35,N/A,black,N/A,M,N/A,non-smoker,N/A,N/A
+GSM101097,61,N/A,white,N/A,M,N/A,non-smoker,N/A,N/A
+GSM101098,37,N/A,black,N/A,F,N/A,non-smoker,N/A,N/A
+GSM101100,47,N/A,black,N/A,M,N/A,non-smoker,N/A,N/A
+GSM101101,38,N/A,hispanic,N/A,M,N/A,non-smoker,N/A,N/A
+GSM101102,49,N/A,white,N/A,F,N/A,non-smoker,N/A,N/A
+GSM101103,45,N/A,white,N/A,M,N/A,non-smoker,N/A,N/A
+GSM101104,36,N/A,white,N/A,M,N/A,non-smoker,N/A,N/A
+GSM101105,38,N/A,black,N/A,M,N/A,non-smoker,N/A,N/A
+GSM101106,35,N/A,black,N/A,M,N/A,non-smoker,N/A,N/A
+GSM101107,46,N/A,white,N/A,M,N/A,"smoker, 21 pack-years",N/A,N/A
+GSM101111,37,N/A,black,N/A,F,N/A,"smoker, 23 pack-years",N/A,N/A
+GSM101113,45,N/A,black,N/A,M,N/A,"smoker, 28 pack-years",N/A,N/A
+GSM101114,48,N/A,white,N/A,M,N/A,"smoker, 20 pack-years",N/A,N/A
+GSM101115,50,N/A,white,N/A,M,N/A,"smoker, 38 pack-years",N/A,N/A
+GSM101116,46,N/A,black,N/A,F,N/A,"smoker, 23 pack-years",N/A,N/A
+GSM114089,56,N/A,black,N/A,M,N/A,"smoker, 80 pack-years",N/A,N/A
+GSM114090,59,N/A,white,N/A,M,N/A,"smoker, 60 pack-years",N/A,N/A
+GSM190149,49,N/A,white,N/A,M,N/A,non-smoker,N/A,N/A
+GSM190150,34,N/A,black,N/A,M,N/A,non-smoker,N/A,N/A
+GSM190151,44,N/A,black,N/A,M,N/A,non-smoker,N/A,N/A
+GSM190152,N/A,45,N/A,white,N/A,M,N/A,non-smoker,N/A
+GSM190153,45,N/A,hispanic,N/A,F,N/A,non-smoker,N/A,N/A
+GSM190154,29,N/A,black/hispanic,N/A,F,N/A,non-smoker,N/A,N/A
+GSM190155,42,N/A,black,N/A,M,N/A,non-smoker,N/A,N/A
+GSM190156,56,N/A,white,N/A,M,N/A,non-smoker,N/A,N/A
+GSM252828,47,N/A,white,N/A,M,N/A,"COPD, GOLD-I, 50 pack-years",N/A,N/A
+GSM252829,N/A,47,N/A,black,N/A,M,N/A,"COPD, GOLD-II, 33 pack-years",N/A
+GSM252830,50,N/A,white,N/A,M,N/A,"COPD, GOLD-II, 35 pack-years",N/A,N/A
+GSM252831,55,N/A,white,N/A,M,N/A,"COPD, GOLD-II, 20 pack-years",N/A,N/A
+GSM252833,59,N/A,white,N/A,M,N/A,"COPD, GOLD-I, 48 pack-years",N/A,N/A
+GSM252835,51,N/A,black,N/A,M,N/A,"COPD, GOLD-II, 75 pack-years",N/A,N/A
+GSM252836,46,N/A,black,N/A,M,N/A,"COPD, GOLD-II, 27 pack-years",N/A,N/A
+GSM252837,56,N/A,white,N/A,M,N/A,"COPD, GOLD-II, 60 pack-years",N/A,N/A
+GSM252838,60,N/A,asian,N/A,M,N/A,"COPD, GOLD-III, 110 pack-years",N/A,N/A
+GSM252839,46,N/A,hispanic,N/A,M,N/A,"COPD, GOLD-I, 22 pack-years",N/A,N/A
+GSM252841,52,N/A,hispanic,N/A,M,N/A,"COPD, GOLD-I, 23 pack-years",N/A,N/A
+GSM252871,40,N/A,black,N/A,M,N/A,"smoker, 24 pack-years",N/A,N/A
+GSM252876,45,N/A,black,N/A,M,N/A,"smoker, 24 pack-years",N/A,N/A
+GSM252879,41,N/A,black,N/A,M,N/A,"smoker, 20 pack-years",N/A,N/A
+GSM252880,47,N/A,black,N/A,M,N/A,"smoker, 29 pack-years",N/A,N/A
+GSM252881,41,N/A,black,N/A,M,N/A,"smoker, 45 pack-years",N/A,N/A
+GSM252882,48,N/A,black,N/A,M,N/A,"smoker, 32 pack-years",N/A,N/A
+GSM252884,43,N/A,black,N/A,F,N/A,"smoker, 36 pack-years",N/A,N/A
+GSM252885,41,N/A,black,N/A,M,N/A,"smoker, 15 pack-years",N/A,N/A
+GSM254149,41,N/A,black,N/A,F,N/A,non-smoker,N/A,N/A
+GSM254150,35,N/A,black,N/A,M,N/A,non-smoker,N/A,N/A
+GSM254151,37,N/A,black,N/A,M,N/A,non-smoker,N/A,N/A
+GSM254152,31,N/A,white,N/A,M,N/A,non-smoker,N/A,N/A
+GSM254157,45,N/A,white,N/A,M,N/A,"smoker, 23 pack-years",N/A,N/A
+GSM254158,50,N/A,black,N/A,F,N/A,"smoker, 22 pack-years",N/A,N/A
+GSM254159,46,N/A,white,N/A,F,N/A,"smoker, 33 pack-years",N/A,N/A
+GSM254160,49,N/A,white,N/A,M,N/A,"smoker, 16 pack-years",N/A,N/A
+GSM254161,40,N/A,black,N/A,F,N/A,"smoker, 47 pack-years",N/A,N/A
+GSM254163,51,N/A,hispanic,N/A,F,N/A,"COPD, GOLD-II, 27.5 pack-years",N/A,N/A
+GSM254169,48,N/A,white,N/A,F,N/A,"COPD, GOLD-II, 34 pack-years",N/A,N/A
+GSM254172,53,N/A,black,N/A,F,N/A,"COPD, GOLD-II, 15 pack-years",N/A,N/A
+GSM254173,42,N/A,black,N/A,M,N/A,"COPD, GOLD-II, 29 pack-years",N/A,N/A
+GSM254174,36,N/A,hispanic,N/A,M,N/A,"COPD, GOLD-I, 32.5 pack-years",N/A,N/A
+GSM254175,44,N/A,black,N/A,M,N/A,"COPD, GOLD-I, 14 pack-years",N/A,N/A
+GSM254176,62,N/A,white,N/A,M,N/A,"COPD, GOLD-I, 24 pack-years",N/A,N/A
+GSM298219,44,N/A,white,N/A,M,N/A,non-smoker,N/A,N/A
+GSM298220,60,N/A,white,N/A,M,N/A,non-smoker,N/A,N/A
+GSM298221,49,N/A,white,N/A,M,N/A,non-smoker,N/A,N/A
+GSM298222,36,N/A,white,N/A,F,N/A,non-smoker,N/A,N/A
+GSM298223,38,N/A,hispanic,N/A,M,N/A,non-smoker,N/A,N/A
+GSM298224,73,N/A,white,N/A,M,N/A,non-smoker,N/A,N/A
+GSM298225,49,N/A,black,N/A,M,N/A,non-smoker,N/A,N/A
+GSM298226,22,N/A,black,N/A,F,N/A,non-smoker,N/A,N/A
+GSM298227,29,N/A,hispanic,N/A,M,N/A,non-smoker,N/A,N/A
+GSM298228,39,N/A,asian,N/A,F,N/A,non-smoker,N/A,N/A
+GSM298229,48,N/A,black,N/A,F,N/A,non-smoker,N/A,N/A
+GSM298230,39,N/A,hispanic,N/A,M,N/A,"smoker, 30 pack-years",N/A,N/A
+GSM298231,54,N/A,white,N/A,F,N/A,"smoker, 45 pack-years",N/A,N/A
+GSM298232,43,N/A,black,N/A,M,N/A,"smoker, 30 pack-years",N/A,N/A
+GSM298233,36,N/A,hispanic,N/A,M,N/A,"smoker, 3 pack-years",N/A,N/A
+GSM298234,41,N/A,black,N/A,F,N/A,"smoker, 22.5 pack-years",N/A,N/A
+GSM298235,46,N/A,black,N/A,F,N/A,"smoker, 19 pack-years",N/A,N/A
+GSM298236,47,N/A,black,N/A,M,N/A,"smoker, 11 pack-years",N/A,N/A
+GSM298237,41,N/A,white,N/A,M,N/A,"smoker, 12 pack-years",N/A,N/A
+GSM298238,42,N/A,white,N/A,F,N/A,"smoker, 20 pack-years",N/A,N/A
+GSM298239,46,N/A,hispanic,N/A,M,N/A,"smoker, 26 pack-years",N/A,N/A
+GSM298240,41,N/A,hispanic,N/A,M,N/A,"smoker, 13 pack-years",N/A,N/A
+GSM298241,32,N/A,black,N/A,F,N/A,"smoker, 7.6 pack-years",N/A,N/A
+GSM298242,27,N/A,black,N/A,F,N/A,"smoker, 3.8 pack-years",N/A,N/A
+GSM298243,35,N/A,black,N/A,M,N/A,"smoker, 5 pack-years",N/A,N/A
+GSM298244,40,N/A,black,N/A,M,N/A,"smoker, 44.3 pack-years",N/A,N/A
+GSM298245,48,N/A,black,N/A,M,N/A,"smoker, 43 pack-years",N/A,N/A
+GSM298246,47,N/A,black,N/A,M,N/A,"smoker, 33 pack-years",N/A,N/A
+GSM298247,41,N/A,black,N/A,M,N/A,"smoker, 38 pack-years",N/A,N/A
+GSM300859,62,N/A,white,N/A,F,N/A,non-smoker,N/A,N/A
+GSM302396,47,N/A,white,N/A,M,N/A,non-smoker,N/A,N/A
+GSM302397,39,N/A,black,N/A,M,N/A,non-smoker,N/A,N/A
+GSM302399,27,N/A,white,N/A,F,N/A,"smoker, 38 pack-years",N/A,N/A
+GSM350871,24,N/A,black,N/A,M,N/A,non-smoker,N/A,N/A
+GSM350873,31,N/A,black,N/A,M,N/A,non-smoker,N/A,N/A
+GSM350874,43,N/A,black,N/A,F,N/A,"smoker, 17.5 pack-years",N/A,N/A
+GSM350955,26,N/A,black,N/A,M,N/A,non-smoker,N/A,N/A
+GSM350956,33,N/A,white,N/A,F,N/A,non-smoker,N/A,N/A
+GSM350957,45,N/A,black,N/A,M,N/A,"smoker, 46 pack-years",N/A,N/A
+GSM350958,48,N/A,black,N/A,F,N/A,"smoker, 26.5 pack-years",N/A,N/A
+GSM364037,N/A,57,N/A,white,N/A,F,N/A,"COPD, GOLD-II, 38.5 pack-years",N/A
+GSM364038,66,N/A,white,N/A,M,N/A,"COPD, GOLD-I, 119 pack-years",N/A,N/A
+GSM364041,45,N/A,white,N/A,M,N/A,"COPD, GOLD-I, 26 pack-years",N/A,N/A
+GSM364045,45,N/A,black,N/A,M,N/A,"COPD, GOLD-II, 24 pack-years",N/A,N/A
+GSM364046,48,N/A,black,N/A,F,N/A,"smoker, 0.5 pack-years",N/A,N/A
+GSM364048,47,N/A,black,N/A,F,N/A,"smoker, 56.5 pack-years",N/A,N/A
+GSM410161,21,N/A,black,N/A,F,N/A,non-smoker,N/A,N/A
+GSM410162,45,N/A,black,N/A,M,N/A,non-smoker,N/A,N/A
+GSM410163,55,N/A,black,N/A,M,N/A,non-smoker,N/A,N/A
+GSM410164,47,N/A,black,N/A,M,N/A,"smoker, 45 pack-years",N/A,N/A
+GSM410165,39,N/A,black,N/A,M,N/A,"smoker, 11 pack-years",N/A,N/A
+GSM434049,68,N/A,white,N/A,M,N/A,non-smoker,N/A,N/A
+GSM434050,26,N/A,hispanic,N/A,F,N/A,non-smoker,N/A,N/A
+GSM434051,45,N/A,black,N/A,F,N/A,non-smoker,N/A,N/A
+GSM434052,40,N/A,white,N/A,M,N/A,non-smoker,N/A,N/A
+GSM434053,40,N/A,hispanic,N/A,M,N/A,"smoker, 29 pack-years",N/A,N/A
+GSM434054,46,N/A,white,N/A,M,N/A,"smoker, 47 pack-years",N/A,N/A
+GSM434055,47,N/A,black,N/A,M,N/A,"smoker, 19.5 pack-years",N/A,N/A
+GSM434056,29,N/A,hispanic,N/A,M,N/A,"smoker, 27 pack-years",N/A,N/A
+GSM434057,30,N/A,hispanic,N/A,M,N/A,"smoker, 10 pack-years",N/A,N/A
+GSM434058,47,N/A,white,N/A,M,N/A,"smoker, 24 pack-years",N/A,N/A
+GSM434059,43,N/A,hispanic,N/A,F,N/A,"smoker, 71 pack-years",N/A,N/A
+GSM434060,48,N/A,white,N/A,M,N/A,"smoker, 46 pack-years",N/A,N/A
+GSM434061,24,N/A,hispanic,N/A,F,N/A,"smoker, 10.5 pack-years",N/A,N/A
+GSM434062,27,N/A,black,N/A,F,N/A,"smoker,  1 pack-years",N/A,N/A
+GSM434063,54,N/A,black,N/A,M,N/A,"smoker, 26 pack-years",N/A,N/A
+GSM434064,73,N/A,black,N/A,F,N/A,"COPD, GOLD-III, 53 pack-years",N/A,N/A
+GSM458579,27,N/A,white,N/A,M,N/A,non-smoker,N/A,N/A
+GSM458580,34,N/A,hispanic,N/A,M,N/A,non-smoker,N/A,N/A
+GSM458581,27,N/A,black,N/A,M,N/A,non-smoker,N/A,N/A
+GSM458582,47,N/A,white,N/A,F,N/A,non-smoker,N/A,N/A
+GSM469991,37,N/A,hispanic,N/A,M,N/A,non-smoker,N/A,N/A
+GSM470000,48,N/A,hispanic,N/A,M,N/A,"smoker, 51 pack-years",N/A,N/A
